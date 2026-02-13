@@ -12,7 +12,11 @@
 ~h
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1770965940,,"wq!"
+|2,0,1770966565,,"wq!"
+:q!
+|2,0,1770966402,,"q!"
+:;
+|2,0,1770966384,,";"
 
 # Search String History (newest to oldest):
 
@@ -25,16 +29,52 @@
 # Registers:
 
 # File marks:
-'0  13  0  ~/pom.xml
-|4,48,13,0,1770965940,"~/pom.xml"
+'0  8  0  ~/src/main/java/com/example/Main.java
+|4,48,8,0,1770966565,"~/src/main/java/com/example/Main.java"
+'1  13  0  ~/src/main/java/com/example/Main.java
+|4,49,13,0,1770966402,"~/src/main/java/com/example/Main.java"
+'2  6  0  ~/src/main/java/com/example/Main.java
+|4,50,6,0,1770966402,"~/src/main/java/com/example/Main.java"
+'3  13  0  ~/pom.xml
+|4,51,13,0,1770965940,"~/pom.xml"
 
 # Jumplist (newest first):
+-'  8  0  ~/src/main/java/com/example/Main.java
+|4,39,8,0,1770966565,"~/src/main/java/com/example/Main.java"
+-'  1  0  ~/src/main/java/com/example/Main.java
+|4,39,1,0,1770966549,"~/src/main/java/com/example/Main.java"
+-'  13  0  ~/src/main/java/com/example/Main.java
+|4,39,13,0,1770966402,"~/src/main/java/com/example/Main.java"
+-'  6  0  ~/src/main/java/com/example/Main.java
+|4,39,6,0,1770966402,"~/src/main/java/com/example/Main.java"
+-'  1  0  ~/src/main/java/com/example/Main.java
+|4,39,1,0,1770966341,"~/src/main/java/com/example/Main.java"
+-'  13  0  ~/pom.xml
+|4,39,13,0,1770965940,"~/pom.xml"
+-'  13  0  ~/pom.xml
+|4,39,13,0,1770965940,"~/pom.xml"
+-'  13  0  ~/pom.xml
+|4,39,13,0,1770965940,"~/pom.xml"
 -'  13  0  ~/pom.xml
 |4,39,13,0,1770965940,"~/pom.xml"
 -'  1  0  ~/pom.xml
 |4,39,1,0,1770965905,"~/pom.xml"
+-'  1  0  ~/pom.xml
+|4,39,1,0,1770965905,"~/pom.xml"
+-'  1  0  ~/pom.xml
+|4,39,1,0,1770965905,"~/pom.xml"
+-'  1  0  ~/pom.xml
+|4,39,1,0,1770965905,"~/pom.xml"
 
 # History of marks within files (newest to oldest):
+
+> ~/src/main/java/com/example/Main.java
+	*	1770966563	0
+	"	8	0
+	^	8	0
+	.	7	1
+	+	14	1
+	+	7	1
 
 > ~/pom.xml
 	*	1770965936	0
